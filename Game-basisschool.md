@@ -1,7 +1,6 @@
 paper prototype:
 
-
-
+![Pictures of the paper prototype](https://imgur.com/a/QrVcUJk)
 
 
 feedback week 1: 
