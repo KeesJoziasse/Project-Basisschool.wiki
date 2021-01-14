@@ -1,5 +1,5 @@
 Welcome to our project wiki!!
 
-![]("C:\Users\31641\Desktop\Kees\paper.jpg")
+[Imgur](https://i.imgur.com/1Mnrw6L.jpg)
 
 
