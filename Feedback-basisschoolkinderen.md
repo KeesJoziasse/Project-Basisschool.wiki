@@ -15,7 +15,7 @@ Het startscherm was duidelijk door de character- en levelselector
 
 Feedback 2:
 
-Toen Rob en ik ons spel op dat moment aan de kinderen presenteerden, kregen we de volgende feedback:
+Toen Rob en Kees ons spel op dat moment aan de kinderen presenteerden, kregen we de volgende feedback:
 
 - Spel langzamer laten lopen
 - Characters gebruiken die zij ook herkenden (Sonic, characters uit Mario, een meisje voor Britt)
