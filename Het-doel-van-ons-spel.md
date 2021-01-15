@@ -1,6 +1,6 @@
 ### Introductie
 
-Het doel van ons spel is om de gebruikers bewust te maken van de keerzijde van sociale media. De speler heeft tijdens het spel meerdere taken, namelijk:
+Het doel van ons spel, Danger Dash, is om de gebruikers bewust te maken van de keerzijde van sociale media. De speler heeft tijdens het spel meerdere taken, namelijk:
 
 - Het ontwijken van obstakels om in leven te blijven.
 - Het verzamelen van objecten per level voor een zo hoog mogelijke score. 
