@@ -2,7 +2,7 @@
 
 - eisen ontwikkelaars 
 
-**Enkele loop in de game **
+**Enkele loop in de game**
 - dit zorgt een soepele game
 - alles aangestuurd vanuit een punt
 
