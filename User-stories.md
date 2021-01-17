@@ -1,6 +1,6 @@
 ## User stories
 
-### eisen ontwikkelaars 
+### Eisen ontwikkelaars 
 
 **Enkele loop in de game**
 - dit zorgt een soepele game
@@ -11,17 +11,23 @@
 - belangrijk aspect van de game (het doel)
 
 **Shop in de game verwerken**
+- zorgt ervoor dat de game een doel krijgt (reward system)
+- wilt het spel meer spelen om werelden en characters vrij te spelen
 
+**Verschillende werelden en characters**
+- game sluit bij meer mensen aan (voor iedereen iets leuks)
+- zorgt voor een langere speeltijd (variatie in de game)
+
+**Duidelijke buttons**
+- geen uitleg nodig in help screen over wat de button doet
+- begrijpelijk voor kinderen
 
 - eisen gebruikers
 
--realistisch doel (niet te ingewikkelde game)
--shop (zorgt ervoor ergens voor gaat spelen motiverende factor)
-- verschillende  worlds en characters (zorgt ervoor dat de game intressant blijft als je het langer speelt)
+
+
 -user stories kinderen
 - bekende characters ( is intressant en actueel)
 - vraagteken box aangepast(logica onbekend)
 - spel langzamer laten starten
 - geen oneidige levels maar verschillende levels
--user stories
--duidelijke buttons zodat er geen vragen onstaan bij de kinderen ( dit was duidelijk)
