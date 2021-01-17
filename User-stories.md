@@ -22,12 +22,13 @@
 - geen uitleg nodig in help screen over wat de button doet
 - begrijpelijk voor kinderen
 
-- eisen gebruikers
+### Eisen gebruikers
 
+**Bekende characters**
+- kinderen vinden dit intressant, omdat het actueel is
+- het past in hun belevingswereld
 
-
--user stories kinderen
-- bekende characters ( is intressant en actueel)
+****
 - vraagteken box aangepast(logica onbekend)
 - spel langzamer laten starten
 - geen oneidige levels maar verschillende levels
