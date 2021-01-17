@@ -28,7 +28,6 @@
 - kinderen vinden dit intressant, omdat het actueel is
 - het past in hun belevingswereld
 
-****
-- vraagteken box aangepast(logica onbekend)
-- spel langzamer laten starten
-- geen oneidige levels maar verschillende levels
+**Rustige start game**
+- kinderen vonden het tempo te snel
+- meer toegankelijk spelniveau 
