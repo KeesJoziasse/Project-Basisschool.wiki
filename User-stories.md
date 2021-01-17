@@ -2,15 +2,15 @@
 
 - eisen ontwikkelaars 
 
-** Enkele loop in de game **
+**Enkele loop in de game **
 - dit zorgt een soepele game
 - alles aangestuurd vanuit een punt
 
-** Duidelijk leer element**
+**Duidelijk leer element**
 - kinderen goed inlichten over online gevaren van kinderlokken
 - belangrijk aspect van de game (het doel)
 
-** Shop in de game verwerken**
+**Shop in de game verwerken**
 
 
 - eisen gebruikers
