@@ -25,9 +25,13 @@
 ### Eisen gebruikers
 
 **Bekende characters**
-- kinderen vinden dit intressant, omdat het actueel is
+- kinderen vinden dit interessant, omdat het actueel is
 - het past in hun belevingswereld
 
 **Rustige start game**
 - kinderen vonden het tempo te snel
 - meer toegankelijk spelniveau 
+
+**interactieve vragen**
+- kinderen worden meer betrokken bij de vragen
+
