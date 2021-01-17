@@ -1,6 +1,6 @@
-## User stories
+### User stories
 
-- eisen ontwikkelaars 
+## eisen ontwikkelaars 
 
 **Enkele loop in de game**
 - dit zorgt een soepele game
